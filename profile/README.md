@@ -4,7 +4,7 @@
 
 A curated list of open-source tools and resources developed within the [CORESpaces](https://cordis.europa.eu/project/id/101239095) Horizon Europe project.
 
-Cities today face growing pressure: rapid urbanisation, climate action targets, rising mobility and energy demand — all while people expect better quality of life. CORESpaces helps cities respond to these challenges in a human-centric way, building local innovation ecosystems where public authorities, industry, academia, and governance actors work together to deploy solutions fit for real urban needs.
+Cities today face growing pressure: rapid urbanisation, climate action targets, rising mobility and energy demand all while people expect better quality of life. CORESpaces helps cities respond to these challenges in a human-centric way, building local innovation ecosystems where public authorities, industry, academia, and governance actors work together to deploy solutions fit for real urban needs.
 
 At the heart of CORESpaces are easy-to-use digital tools combining big data, digital twins, city models, and immersive technologies helping cities rethink how urban spaces are designed, test decisions before building them, and manage mobility, energy, and public space more efficiently.
 
